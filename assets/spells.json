@@ -1,0 +1,47 @@
+{
+  "expelliarmus": {
+    "name": "Expelliarmus",
+    "damage": 30,
+    "range": 0.7,
+    "cooldown": 3.0,
+    "effect": "disarm",
+    "gesture": "flick",
+    "description": "Disarming charm"
+  },
+  "stupefy": {
+    "name": "Stupefy",
+    "damage": 25,
+    "range": 0.6,
+    "cooldown": 2.5,
+    "effect": "stun",
+    "gesture": "jab",
+    "description": "Stunning spell"
+  },
+  "protego": {
+    "name": "Protego",
+    "damage": 0,
+    "range": 0,
+    "cooldown": 5.0,
+    "effect": "shield",
+    "gesture": "swish",
+    "description": "Shield charm"
+  },
+  "incendio": {
+    "name": "Incendio",
+    "damage": 20,
+    "range": 0.5,
+    "cooldown": 4.0,
+    "effect": "burn",
+    "gesture": "flick",
+    "description": "Fire spell"
+  },
+  "aguamenti": {
+    "name": "Aguamenti",
+    "damage": 15,
+    "range": 0.6,
+    "cooldown": 3.0,
+    "effect": "water",
+    "gesture": "swish",
+    "description": "Water spell"
+  }
+}
